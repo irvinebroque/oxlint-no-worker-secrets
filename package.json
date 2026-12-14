@@ -1,0 +1,42 @@
+{
+  "name": "oxlint-no-worker-secrets",
+  "version": "0.1.0",
+  "description": "Oxlint JS plugin that prevents legacy Cloudflare Worker secret bindings and CLI secret uploads in favor of Secrets Store",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brendan Irvine-Broque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irvinebroque/oxlint-no-worker-secrets.git"
+  },
+  "homepage": "https://github.com/irvinebroque/oxlint-no-worker-secrets#readme",
+  "bugs": {
+    "url": "https://github.com/irvinebroque/oxlint-no-worker-secrets/issues"
+  },
+  "exports": "./src/index.mjs",
+  "main": "./src/index.mjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "linter",
+    "cloudflare",
+    "cloudflare-workers",
+    "secrets-store",
+    "security"
+  ],
+  "peerDependencies": {
+    "oxlint": ">=1.0.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.97.0"
+  }
+}
